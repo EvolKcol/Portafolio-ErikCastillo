@@ -1,16 +1,23 @@
 import { Box, Button, Container, Typography } from "@mui/material"
 import { LaptopChromebook, Email } from "@mui/icons-material"
-
+import bghero from '../assets/bghero.png'
 
 function Hero() {
+  console.log(bghero);
   return (
-    <Box sx={{
+    <Box component="section" sx={{
       display: 'flex',
       minHeight: '380px',
       alignItems: 'center',
       backgroundColor: '#fffffffc',
+      position:"relative",
       
       py: 6,
+      backgroundImage:`url(${bghero})`,
+      backgroundSize:'cover',
+      backgroundPosition:"center",
+      backgroundRepeat:"no-repeat",
+      
     }}>
       <Container maxWidth="lg">
         <Box sx={{
@@ -106,19 +113,7 @@ function Hero() {
             </Box>
 
           </Box>
-          <Box
-          sx={{
-            width:"40%",
-            height:"40%"
-          }}>
-            <Box component="img" src="./fondo.png"
-            sx={{
-              width:"110%",
-              
-            }}>
-
-            </Box>
-          </Box>
+         
           
 
         </Box>

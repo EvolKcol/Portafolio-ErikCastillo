@@ -1,4 +1,4 @@
-import { Box, Card, CardContent, Container, Typography } from "@mui/material"
+import { Box, Card, CardContent, Container, Divider, Stack, Typography } from "@mui/material"
 
 function MiSobre(){
     return(
@@ -50,78 +50,25 @@ function MiSobre(){
                             Soy un tecnico en ensamblaje y mantenimiento de computadoras, con interes en la tecnologia y el aprendizaje continuo.
 
                         </Typography>
-                        <Box sx={{
-                            display:"flex",
-                            gap:3,
-                            marginTop:"20px"
-                        }}>
-                            <Card sx={{
-                                width:"198px",
-                                height:"119px"
+                        <Box>
+                            <Stack direction="row" divider={<Divider orientation="vertical" flexItem />} spacing={10} sx={{
+                                borderColor:"#F52D70", 
+                                borderRightWidth:"2",
+                                marginTop:"50px"
                             }}>
-                                <CardContent sx={{
-                                    textAlign:"left"
+                                <Typography variant="h4" sx={{
+                                    color:"#F52D70",
+                                    fontWeight:"bold"
                                 }}>
-                                    <Typography variant="h6" sx={{
-                                        color:"#F52D70",
-                                        fontWeight:"bold"
-                                    }}>
-                                        120+
-                                    </Typography>
-                                    <Typography variant="subtitle2" sx={{
-                                        fontWeight:"bold"
-                                    }}>
-                                        Equipos ensamblados
-                                    </Typography>
-
-                                </CardContent>
-                            </Card>
-                            <Card sx={{
-                                width:"198px",
-                                height:"119px",
-                                borderColor:"#F52D70",
-                                borderLeftWidth:"10px",
-                                borderRightWidth:"10px"
-                            }}>
-                                <CardContent sx={{
-                                    textAlign:"left"
-                                }}>
-                                    <Typography variant="h6" sx={{
-                                        color:"#F52D70",
-                                        fontWeight:"bold"
-                                    }}>
-                                        5
-                                    </Typography>
-                                    <Typography variant="subtitle2" sx={{
-                                        fontWeight:"bold"
-                                    }}>
-                                        Años de experiencia
-                                    </Typography>
-
-                                </CardContent>
-                            </Card>
-                            <Card sx={{
-                                width:"198px",
-                                height:"119px"
-                            }}>
-                                <CardContent sx={{
-                                    textAlign:"left"
-                                }}>
-                                    <Typography variant="h6" sx={{
-                                        color:"#F52D70",
-                                        fontWeight:"bold"
-                                    }}>
-                                        100%
-                                    </Typography>
-                                    <Typography variant="subtitle2" sx={{
-                                        fontWeight:"bold"
-                                    }}>
-                                        Compromiso
-                                    </Typography>
-
-                                </CardContent>
-                            </Card>
-                            
+                                    120+
+                                </Typography>
+                                <Typography variant="h4">
+                                    +5
+                                </Typography>
+                                <Typography variant="h4">
+                                    100%
+                                </Typography>
+                            </Stack>
                         </Box>
 
                     </Box>
