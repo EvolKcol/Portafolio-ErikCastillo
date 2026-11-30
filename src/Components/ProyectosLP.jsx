@@ -31,9 +31,9 @@ function ProyectosLP(){
                                 width:"50%"
 
                             }}>
-                                <Typography variant='h6' sx={{
+                                <Typography variant='h4' sx={{
                                     
-                                    fontSize:"bold"
+                                    fontWidth:"bold"
                                 }}>
                                     Proyectos
                                     
@@ -69,7 +69,8 @@ function ProyectosLP(){
                     <Box sx={{
                         display:"flex",
                         gap:10,
-                        marginLeft:"25px"
+                        marginLeft:"25px",
+                        marginTop:"10px"
                     }}>
                         <Card sx={{
                             width:"310px",
