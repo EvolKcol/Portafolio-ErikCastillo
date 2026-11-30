@@ -51,22 +51,46 @@ function MiSobre(){
 
                         </Typography>
                         <Box>
-                            <Stack direction="row" divider={<Divider orientation="vertical" flexItem />} spacing={10} sx={{
-                                borderColor:"#F52D70", 
+                            <Stack direction="row" divider={<Divider orientation="vertical" flexItem />} spacing={12} sx={{
+                                borderColor:'#F52D70', 
                                 borderRightWidth:"2",
-                                marginTop:"50px"
+                                marginTop:"50px",
+                                borderWidth:"30px",
+                                borderRightColor:"#F52D70"
                             }}>
                                 <Typography variant="h4" sx={{
                                     color:"#F52D70",
                                     fontWeight:"bold"
                                 }}>
                                     120+
+                                    <Typography variant="h6" sx={{
+                                        color:"#000000",
+
+                                    }}>
+                                        Equipos ensamblados
+                                    </Typography>
                                 </Typography>
-                                <Typography variant="h4">
+                                <Typography variant="h4" sx={{
+                                    color:"#F52D70",
+                                    fontWeight:"bold"
+                                }}>
                                     +5
+                                    <Typography variant="h6" sx={{
+                                        color:"#000000"
+                                    }}>
+                                        Años de experiencia
+                                    </Typography>
                                 </Typography>
-                                <Typography variant="h4">
+                                <Typography variant="h4" sx={{
+                                    color:"#F52D70",
+                                    fontWeight:"bold"
+                                }}>
                                     100%
+                                    <Typography variant="h6" sx={{
+                                        color:"#000000"
+                                    }}>
+                                        Compromiso
+                                    </Typography>
                                 </Typography>
                             </Stack>
                         </Box>
