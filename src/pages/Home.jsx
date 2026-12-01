@@ -4,6 +4,9 @@ import ProyectosLP from "../Components/ProyectosLP"
 import Habilidades from "../Components/Habilidades"
 import { GlobalStyles } from "@mui/material"
 import png from '../assets/png.jpg'
+import ContactoHm from "../Components/ContactoHm"
+
+
 function Home() {
   return (
     
@@ -23,6 +26,7 @@ function Home() {
       <MiSobre />
       <ProyectosLP/>
       <Habilidades/>
+      <ContactoHm/>
     </>
   )
 }

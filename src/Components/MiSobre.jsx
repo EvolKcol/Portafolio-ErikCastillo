@@ -10,15 +10,16 @@ function MiSobre(){
             backdropFilter: 'blur(10px)',
             borderRadius: 2,
             border: '1px solid rgba(255, 255, 255, 0.3)',
-    p: 4,
-
+            p: 4,
+            
             py:6
         }}>
-            <Container maxWidth="lg">
+            <Container maxWidth="lg" >
                 <Box sx={{
                     display:"flex",
                     gap:2,
                     alignItems:"center"
+                    
 
                 }}>
                     <Box sx={{
