@@ -3,14 +3,14 @@ import MiSobre from "../Components/MiSobre"
 import ProyectosLP from "../Components/ProyectosLP"
 import Habilidades from "../Components/Habilidades"
 import { GlobalStyles } from "@mui/material"
-import Fonditoestrellado from '../assets/Fonditoestrellado.jpg'
+import png from '../assets/png.jpg'
 function Home() {
   return (
     
     <>
-      {/* <GlobalStyles styles={{
+      <GlobalStyles styles={{
         body: {
-          backgroundImage: `url(${Fonditoestrellado})`,
+          backgroundImage: `url(${png})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
@@ -18,7 +18,7 @@ function Home() {
 
         }
       }}
-      /> */}
+      />
       <Hero />
       <MiSobre />
       <ProyectosLP/>

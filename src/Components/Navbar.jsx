@@ -4,9 +4,9 @@ import { AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/materi
 
 function Navbar() {
     return (
-        <AppBar position="static" elevation={0} 
+        <AppBar color="transparent" position="static" elevation={0} 
         sx={{ 
-            backgroundColor: '#ffffffe8',
+            
             borderBottom:"3px solid #ffffff3b"
             
         }}>

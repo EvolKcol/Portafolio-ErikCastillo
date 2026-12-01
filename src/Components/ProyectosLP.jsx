@@ -7,7 +7,7 @@ function ProyectosLP(){
             display: 'flex',
             minHeight: '380px',
             alignItems: 'center',
-            backgroundColor: '#fffffffc',
+            
             
             py: 6,
         }}>

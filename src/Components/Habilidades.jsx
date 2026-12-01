@@ -7,11 +7,14 @@ function Habilidades(){
             display: 'flex',
             minHeight: '350px',
             alignItems: 'center',
-            backgroundColor: '#ffffff',
+            backgroundColor: 'rgba(255, 255, 255, 0.15)',
+            backdropFilter: 'blur(10px)',
+            borderRadius: 2,
+            border: '1px solid rgba(255, 255, 255, 0.3)',
             py:6
         }}>
             <Container maxWidth="lg">
-                <Box sx={{
+                <Grid sx={{
                     display:"block"
                     
                 }}>
@@ -313,7 +316,7 @@ function Habilidades(){
 
                     </Box>
 
-                </Box>
+                </Grid>
             </Container>
         </Box>
     )
