@@ -5,11 +5,11 @@ function Footer() {
     return (
         <Box sx={{
             display: 'flex',
-            minHeight: { xs: 420, md: 480 },
+            minHeight: "180px",
             alignItems: 'center',
             backgroundColor: '#1a1a2e',
             
-            py: 6,
+            py: 2,
         }}>
             <Container maxWidth="lg" >
                 <Box sx={{
