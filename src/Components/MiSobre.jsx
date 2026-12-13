@@ -11,7 +11,7 @@ function MiSobre(){
             borderRadius: 2,
             border: '1px solid rgba(255, 255, 255, 0.3)',
             p: 4,
-            
+            flexDirection: {xs: "column", md:"row"},
             py:6
         }}>
             <Container maxWidth="lg" >
