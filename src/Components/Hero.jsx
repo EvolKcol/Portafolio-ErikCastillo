@@ -7,7 +7,9 @@ function Hero() {
   return (
     <Box component="section" sx={{
       display: 'flex',
-      minHeight: '380px',
+      minHeight: { xs: 420, md: 480 },
+      position:"relative",
+      overflow:"hidden",
       alignItems: 'center',
       backgroundColor: '#fffffffc',
       position:"relative",

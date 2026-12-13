@@ -5,7 +5,7 @@ function Footer() {
     return (
         <Box sx={{
             display: 'flex',
-            minHeight: '180px',
+            minHeight: { xs: 420, md: 480 },
             alignItems: 'center',
             backgroundColor: '#1a1a2e',
             

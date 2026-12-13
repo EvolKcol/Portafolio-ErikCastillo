@@ -5,7 +5,7 @@ function ContactoHm(){
     return (
         <Box sx={{
             display: 'flex',
-            minHeight: '380px',
+            minHeight: { xs: 420, md: 480 },
             alignItems: 'center',
             
             

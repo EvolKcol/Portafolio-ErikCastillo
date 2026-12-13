@@ -5,7 +5,7 @@ function Habilidades(){
     return(
         <Box sx={{
             display: 'flex',
-            minHeight: '350px',
+            minHeight: { xs: 420, md: 480 },
             alignItems: 'center',
             backgroundColor: 'rgba(255, 255, 255, 0.15)',
             backdropFilter: 'blur(10px)',
