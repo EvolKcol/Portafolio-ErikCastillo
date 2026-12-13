@@ -16,7 +16,11 @@ function Navbar() {
                 
             }}>
                 <Toolbar disableGutters>
-                    {/* Logo */}
+                    <Box component="img" src='./UnicornBG.png' sx={{
+                        width:"50px"
+                    }}>
+
+                    </Box>
                     <Box sx={{
                         display: 'flex',
                         alinItems: 'center',

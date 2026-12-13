@@ -16,54 +16,77 @@ function Footer() {
                     display: 'flex',
                     justifyContent: 'center',
                     alignItems: 'center',
-                    py: 6,
+                    py: 4,
+                    alignItems:"center"
                 }}>
                     <Box sx={{
                         display: 'flex',
                         gap: 10,
                     }}>
-                        <Box sx={{
-                            display: 'flex',
-                            alignItems: 'center',
-                            gap: 2,
-                        }}>    
-                            <Box component="img" src="public/UnicornBG.png" sx={{
-                                width: '100px',
-                                height: '100px',
-                                borderRight:"2px"
-                            }}>
-                                
-                            </Box>
-                            <Typography variant="h5" sx={{ color: 'white', fontWeight: 'bold', borderRight:"2px" }}>Unicorn Assembly</Typography>
-                        </Box>
-                        <Stack direction="row" spacing={2} sx={{ 
-                            
-                            borderColor:'#f5f5f5', 
-                            borderRightWidth:"2",
-                            
-                            borderWidth:"30px",
+                        <Stack direction="row" divider={<Divider orientation="vertical" flexItem />} spacing={10} sx={{
+                            display:"flex"
                         }}>
-                            <Typography sx={{ color: 'white' }}>
-                                Inicio
-                            </Typography>
-                            <Typography sx={{ color: 'white' }} >
-                                Sobre mí
-                            </Typography>
-                            <Typography sx={{ color: 'white' }}>
-                                Proyectos
-                            </Typography>
-                            <Typography sx={{ color: 'white' }}>
-                                Contacto
-                            </Typography>
+                            <Box sx={{
+                                display: 'flex',
+                                alignItems: 'center',
+                                gap: 2,
+                            }}>    
+                                <Box component="img" src="public/UnicornBG.png" sx={{
+                                    width: '100px',
+                                    height: '100px',
+                                    borderRight:"2px"
+                                }}>
+                                    
+                                </Box>
+                                <Typography variant="h5" sx={{ color: 'white', fontWeight: 'bold', borderRight:"2px" }}>Unicorn Assembly</Typography>
+                            </Box>
+                            <Stack direction="column" divider={<Divider orientation="horizontal" flexItem />} spacing={1} sx={{ 
                             
-                            
+                                
+                                
+                                borderWidth:"30px",
+                            }}>
+                                <Typography sx={{ color: 'white' }}>
+                                    Inicio
+                                </Typography>
+                                <Typography sx={{ color: 'white' }} >
+                                    Sobre mí
+                                </Typography>
+                                <Typography sx={{ color: 'white' }}>
+                                    Proyectos
+                                </Typography>
+                                <Typography sx={{ color: 'white' }}>
+                                    Contacto
+                                </Typography>
+                                
+                                <Box sx={{
+                                    gap:3,
+                                    display:"flex"
+                                }}>
+                                    <GitHub sx={{ color: 'white', }} />
+                                    <YouTube sx={{ color: 'white', }} />
+                                    <LinkedIn sx={{ color: 'white', }} />
+                                </Box>
+                                
+                            </Stack>
                         </Stack>
-                        <Box>
-                            <GitHub sx={{ color: 'white', marginLeft: '10px' }} />
-                            <YouTube sx={{ color: 'white', marginLeft: '10px' }} />
-                            <LinkedIn sx={{ color: 'white', marginLeft: '10px' }} />
-                        </Box>
+                        
                     </Box>
+                    
+                </Box>
+                <Box sx={{
+                    marginTop:"30px",
+                    borderTop:"10px",
+                    borderColor:"#ffffff",
+                    display:"flex",
+                    justifyContent:"center",
+                    alignItems:"center"
+                }}>
+                    <Typography sx={{
+                        color:"#ffffff"
+                    }}>
+                        Derechos Reservados 2026®
+                    </Typography>
                 </Box>
             </Container>
         </Box>
