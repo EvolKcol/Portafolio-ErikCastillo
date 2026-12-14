@@ -1,325 +1,95 @@
-import { Box, Card, CardContent, Container, Divider, Stack, Typography, Grow, Grid, CardActions, Slide, Slider } from "@mui/material"
-import { LaptopChromebook, Email, Memory, ShowChart, MultilineChart, WaterDrop, Bolt, Speed, MemoryOutlined, MultilineChartOutlined, BoltOutlined, WaterDropOutlined, ShowChartOutlined, AreaChart, AreaChartOutlined, SpeedOutlined } from "@mui/icons-material"
+import { Box, Card, CardContent, CardActions, Container, Typography, Slider } from "@mui/material"
+import {
+  MemoryOutlined,
+  MultilineChartOutlined,
+  BoltOutlined,
+  WaterDropOutlined,
+  AreaChartOutlined,
+  SpeedOutlined,
+} from "@mui/icons-material"
 
-function Habilidades(){
-    return(
+const habilidades = [
+  { Icon: MemoryOutlined, title: "Ensamblado", value: 95 },
+  { Icon: MultilineChartOutlined, title: "Cableado limpio", value: 90 },
+  { Icon: BoltOutlined, title: "Overclock", value: 75 },
+  { Icon: WaterDropOutlined, title: "Water Cooling", value: 80 },
+  { Icon: AreaChartOutlined, title: "Diagnóstico", value: 90 },
+  { Icon: SpeedOutlined, title: "Optimización", value: 85 },
+]
+
+function Habilidades() {
+  return (
+    <Box sx={{
+      display: 'flex',
+      minHeight: { xs: 420, md: 480 },
+      alignItems: 'center',
+      backgroundColor: 'rgba(255, 255, 255, 0.15)',
+      backdropFilter: 'blur(10px)',
+      borderRadius: 2,
+      border: '1px solid rgba(255, 255, 255, 0.3)',
+      py: 6,
+    }}>
+      <Container maxWidth="lg">
+        <Typography variant="h4" sx={{ fontWeight: "bold" }}>
+          Habilidades
+        </Typography>
+
         <Box sx={{
-            display: 'flex',
-            minHeight: { xs: 420, md: 480 },
-            alignItems: 'center',
-            backgroundColor: 'rgba(255, 255, 255, 0.15)',
-            backdropFilter: 'blur(10px)',
-            borderRadius: 2,
-            border: '1px solid rgba(255, 255, 255, 0.3)',
-            py:6
+          marginTop: "20px",
+          display: "flex",
+          flexWrap: "wrap",
+          gap: { xs: 3, md: 8 },
+          justifyContent: "center",
         }}>
-            <Container maxWidth="lg">
-                <Grid sx={{
-                    display:"block"
-                    
+          {habilidades.map(({ Icon, title, value }) => (
+            <Card key={title} sx={{
+              width: "300px",
+              maxWidth: "100%",
+              height: "150px",
+              borderRadius: "9%",
+            }}>
+              <CardContent sx={{
+                position: "relative",
+                zIndex: 1,
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+              }}>
+                <Icon sx={{
+                  color: "#F52D70",
+                  width: "1.7em",
+                  height: "1.7em",
+                }} />
+                <Typography sx={{
+                  color: "#F52D70",
+                  fontWeight: "bold",
                 }}>
-                    <Typography variant="h4" sx={{
-                        fontWeight:"bold"
-                    }}>
-                        Habilidades
-                    </Typography>
-                    <Box sx={{
-                        marginTop:"20px",
-                        display:"flex",
-                        gap:8,
-                        justifyContent:"center"
-                    }}>
-                        
-                        <Card sx={{
-                            width:"300px",
-                            height:"150px",
-                            borderRadius:"9%"
-                        }}>
-                            <CardContent sx={{
-                                position:"relative",
-                                zIndex:1,
-                                display:"flex",
-                                alignItems:"center",
-                                justifyContent:"space-between",
-                                gap:20
-                            }}>
-                                <MemoryOutlined sx={{
-                                    color:"#F52D70",
-                                    width:"1.7em",
-                                    height:"1.7em"
-                                }}/>
-                                <Typography sx={{
-                                    color:"#F52D70",
-                                    fontWeight:"bold"
-                                }}>
-                                    95%
-                                </Typography>
-
-
-
-                            </CardContent>
-                            <CardActions sx={{
-                                display:"block"
-                            }}>
-                                <Typography sx={{
-                                    marginLeft:"10px",
-                                    fontWeight:"bold"
-                                }}>
-                                    Ensamblado
-                                </Typography>
-                                <Slider  defaultValue={95} aria-label="Disabled-slider" sx={{
-                                    color:'#F52D70',
-                                    pointerEvents:"none",
-                                    width:"92%"
-                                }}>
-
-                                </Slider>
-                            </CardActions>
-                        </Card>
-                        <Card sx={{
-                            width:"300px",
-                            height:"150px",
-                            borderRadius:"9%"
-                        }}>
-                            <CardContent sx={{
-                                position:"relative",
-                                zIndex:1,
-                                display:"flex",
-                                alignItems:"center",
-                                justifyContent:"space-between",
-                                gap:20
-                            }}>
-                                <MultilineChartOutlined sx={{
-                                    color:"#F52D70",
-                                    width:"1.7em",
-                                    height:"1.7em"
-                                }}/>
-                                <Typography sx={{
-                                    color:"#F52D70",
-                                    fontWeight:"bold"
-                                }}>
-                                    90%
-                                </Typography>
-
-
-
-                            </CardContent>
-                            <CardActions sx={{
-                                display:"block"
-                            }}>
-                                <Typography sx={{
-                                    marginLeft:"10px",
-                                    fontWeight:"bold"
-                                }}>
-                                    Cableado limpio
-                                </Typography>
-                                <Slider  defaultValue={90} aria-label="Disabled-slider" sx={{
-                                    color:'#F52D70',
-                                    pointerEvents:"none",
-                                    width:"92%"
-                                }}>
-
-                                </Slider>
-                            </CardActions>
-                        </Card>
-                        <Card sx={{
-                            width:"300px",
-                            height:"150px",
-                            borderRadius:"9%"
-                        }}>
-                            <CardContent sx={{
-                                position:"relative",
-                                zIndex:1,
-                                display:"flex",
-                                alignItems:"center",
-                                justifyContent:"space-between",
-                                gap:20
-                            }}>
-                                <BoltOutlined sx={{
-                                    color:"#F52D70",
-                                    width:"1.7em",
-                                    height:"1.7em"
-                                }}/>
-                                <Typography sx={{
-                                    color:"#F52D70",
-                                    fontWeight:"bold"
-                                }}>
-                                    75%
-                                </Typography>
-
-
-
-                            </CardContent>
-                            <CardActions sx={{
-                                display:"block"
-                            }}>
-                                <Typography sx={{
-                                    marginLeft:"10px",
-                                    fontWeight:"bold"
-                                }}>
-                                    Overclock
-                                </Typography>
-                                <Slider  defaultValue={75} aria-label="Disabled-slider" sx={{
-                                    color:'#F52D70',
-                                    pointerEvents:"none",
-                                    width:"92%"
-                                }}>
-
-                                </Slider>
-                            </CardActions>
-                        </Card>
-                    </Box>
-                    <Box sx={{
-                        marginTop:"10px",
-                        display:"flex",
-                        gap:8,
-                        justifyContent:"center"
-                    }}>
-                        <Card sx={{
-                            width:"300px",
-                            height:"150px",
-                            borderRadius:"9%"
-                        }}>
-                            <CardContent sx={{
-                                position:"relative",
-                                zIndex:1,
-                                display:"flex",
-                                alignItems:"center",
-                                justifyContent:"space-between",
-                                gap:20
-                            }}>
-                                <WaterDropOutlined sx={{
-                                    color:"#F52D70",
-                                    width:"1.7em",
-                                    height:"1.7em"
-                                }}/>
-                                <Typography sx={{
-                                    color:"#F52D70",
-                                    fontWeight:"bold"
-                                }}>
-                                    80%
-                                </Typography>
-
-
-
-                            </CardContent>
-                            <CardActions sx={{
-                                display:"block"
-                            }}>
-                                <Typography sx={{
-                                    marginLeft:"10px",
-                                    fontWeight:"bold"
-                                }}>
-                                    Water Cooling
-                                </Typography>
-                                <Slider  defaultValue={80} aria-label="Disabled-slider" sx={{
-                                    color:'#F52D70',
-                                    pointerEvents:"none",
-                                    width:"92%"
-                                }}>
-
-                                </Slider>
-                            </CardActions>
-                        </Card>
-                        <Card sx={{
-                            width:"300px",
-                            height:"150px",
-                            borderRadius:"9%"
-                        }}>
-                            <CardContent sx={{
-                                position:"relative",
-                                zIndex:1,
-                                display:"flex",
-                                alignItems:"center",
-                                justifyContent:"space-between",
-                                gap:20
-                            }}>
-                                <AreaChartOutlined sx={{
-                                    color:"#F52D70",
-                                    width:"1.7em",
-                                    height:"1.7em"
-                                }}/>
-                                <Typography sx={{
-                                    color:"#F52D70",
-                                    fontWeight:"bold"
-                                }}>
-                                    90%
-                                </Typography>
-
-
-
-                            </CardContent>
-                            <CardActions sx={{
-                                display:"block"
-                            }}>
-                                <Typography sx={{
-                                    marginLeft:"10px",
-                                    fontWeight:"bold"
-                                }}>
-                                    Diagnóstico
-                                </Typography>
-                                <Slider  defaultValue={90} aria-label="Disabled-slider" sx={{
-                                    color:'#F52D70',
-                                    pointerEvents:"none",
-                                    width:"92%"
-                                }}>
-
-                                </Slider>
-                            </CardActions>
-                        </Card>
-                        <Card sx={{
-                            width:"300px",
-                            height:"150px",
-                            borderRadius:"9%"
-                        }}>
-                            <CardContent sx={{
-                                position:"relative",
-                                zIndex:1,
-                                display:"flex",
-                                alignItems:"center",
-                                justifyContent:"space-between",
-                                gap:20
-                            }}>
-                                <SpeedOutlined sx={{
-                                    color:"#F52D70",
-                                    width:"1.7em",
-                                    height:"1.7em"
-                                }}/>
-                                <Typography sx={{
-                                    color:"#F52D70",
-                                    fontWeight:"bold"
-                                }}>
-                                    85%
-                                </Typography>
-
-
-
-                            </CardContent>
-                            <CardActions sx={{
-                                display:"block"
-                            }}>
-                                <Typography sx={{
-                                    marginLeft:"10px",
-                                    fontWeight:"bold"
-                                }}>
-                                    Optimización
-                                </Typography>
-                                <Slider  defaultValue={85} aria-label="Disabled-slider" sx={{
-                                    color:'#F52D70',
-                                    pointerEvents:"none",
-                                    width:"92%"
-                                }}>
-
-                                </Slider>
-                            </CardActions>
-                        </Card>
-
-                    </Box>
-
-                </Grid>
-            </Container>
+                  {value}%
+                </Typography>
+              </CardContent>
+              <CardActions sx={{ display: "block" }}>
+                <Typography sx={{
+                  marginLeft: "10px",
+                  fontWeight: "bold",
+                }}>
+                  {title}
+                </Typography>
+                <Slider
+                  defaultValue={value}
+                  aria-label="Nivel de habilidad"
+                  sx={{
+                    color: '#F52D70',
+                    pointerEvents: "none",
+                    width: "92%",
+                  }}
+                />
+              </CardActions>
+            </Card>
+          ))}
         </Box>
-    )
+      </Container>
+    </Box>
+  )
 }
 
 export default Habilidades
