@@ -1,6 +1,11 @@
+import HeroProyect from "../ComponentesP/HeroProyect"
+import ProyectosP from "../ComponentesP/ProyectosP"
 function Proyectos() {
   return (
-    <h1>Proyectos</h1>
+    <>
+      <HeroProyect />
+      <ProyectosP />
+    </>
   )
 }
 
