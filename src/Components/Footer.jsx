@@ -31,7 +31,7 @@ function Footer() {
                                 alignItems: 'center',
                                 gap: 2,
                             }}>    
-                                <Box component="img" src="public/UnicornBG.png" sx={{
+                                <Box component="img" src="./UnicornBG.png" sx={{
                                     width: '100px',
                                     height: '100px',
                                     borderRight:"2px"

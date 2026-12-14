@@ -12,7 +12,7 @@ function Hero() {
       overflow:"hidden",
       alignItems: 'center',
       backgroundColor: '#fffffffc',
-      position:"relative",
+      
       
       py: 6,
       backgroundImage:`url(${bghero})`,
